@@ -1,10 +1,11 @@
+git add .
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ember Lily</title>
-<style>
+<style> 
   :root{--accent:#7fe3ff}
   html,body{margin:0;height:100%;background:#000;overflow:hidden}
   canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
@@ -44,7 +45,7 @@ const TAU = Math.PI * 2;
 const cv = document.getElementById('gl');
 const gl = cv.getContext('webgl', { antialias: true, alpha: false, preserveDrawingBuffer: true });
 
-let _s = 1;
+let _s = 1;//sumo is so cool.
 function rand() { _s = (_s * 1664525 + 1013904223) >>> 0; return _s / 4294967296; }
 const rnd = (a, b) => a + rand() * (b - a);
 const pick = arr => arr[(rand() * arr.length) | 0];
